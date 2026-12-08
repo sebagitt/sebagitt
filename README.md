@@ -1,6 +1,7 @@
 ### Data Analyst full-stack | Analytics Engineer 
+Du cadrage du besoin métier au tableau de bord livré.
 
-15 ans de projets B2B dans l'IT et la communication. 
+15 ans de projets B2B dans l'IT et la communication.
 Diplômé Data Analyst (RNCP 6, formation intensive), 12 projets appliqués et orientés Analytics Engineering.
 
 Pipelines ELT, modélisation analytique, ML supervisé, dashboards BI -> documenté, testé et versionné.
@@ -21,6 +22,7 @@ Pipelines ELT, modélisation analytique, ML supervisé, dashboards BI -> documen
 * **Orchestration & CI/CD :** Airflow, GitHub Actions, Git, gestion d'environnements (uv)
 * **Python :** Pandas, Scikit-Learn, Statsmodels, Plotly, Streamlit
 * **BI & Dashboarding :** Power BI (DAX, Power Query, RLS)
+* **Cadrage & métier :** recueil des besoins, ateliers utilisateurs, KPI et règles de gestion, documentation
   
 ---
 

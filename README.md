@@ -1,7 +1,7 @@
 ### Data Analyst full-stack | Analytics Engineer 
 
-15 ans de projets B2B dans la tech, le web et la communication. 
-Depuis 2025 : formation intensive data avec 12 projets appliqués, RNCP 6.
+15 ans de projets B2B dans l'IT et la communication. 
+Diplômé Data Analyst (RNCP 6, formation intensive), 12 projets appliqués et orientés Analytics Engineering.
 
 Pipelines ELT, modélisation analytique, ML supervisé, dashboards BI -> documenté, testé et versionné.
 
@@ -16,10 +16,12 @@ Pipelines ELT, modélisation analytique, ML supervisé, dashboards BI -> documen
 
 ### 🛠️ Compétences techniques
 
-* **Data Transformation :** dbt, SQL (MySQL, Snowflake, DuckDB)
-* **Python :** Pandas, Scikit-Learn, Statsmodels, Plotly
-* **BI & Dashboarding :** Power BI (DAX, Power Query)
-* **MLOps & Outils :** Streamlit, GitHub Actions, gestion d'environnements (uv), Git
+* **Transformation & modélisation :** SQL, dbt (tests, documentation)
+* **Bases & plateformes :** Snowflake, Databricks, PostgreSQL, DuckDB, MySQL
+* **Orchestration & CI/CD :** Airflow, GitHub Actions, Git, gestion d'environnements (uv)
+* **Python :** Pandas, Scikit-Learn, Statsmodels, Plotly, Streamlit
+* **BI & Dashboarding :** Power BI (DAX, Power Query, RLS)
+  
 ---
 
 

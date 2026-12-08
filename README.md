@@ -1,5 +1,5 @@
 ### Data Analyst full-stack | Analytics Engineer 
-Du cadrage du besoin métier au tableau de bord livré.
+_Du cadrage du besoin métier au tableau de bord livré._
 
 15 ans de projets B2B dans l'IT et la communication.
 Diplômé Data Analyst (RNCP 6, formation intensive), 12 projets appliqués et orientés Analytics Engineering.
